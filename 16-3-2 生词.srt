@@ -1,9 +1,9 @@
 1
-00:00:01,616 --> 00:00:03,215
+00:00:01,616 --> 00:00:03,214
 (Q11&12（多选）)  
 
 2
-00:00:03,215 --> 00:00:10,509
+00:00:03,214 --> 00:00:10,509
 ⭐ ️【recruitment consultant = 招聘顾问】
 
 3
@@ -15,71 +15,71 @@
  
 
 5
-00:00:28,533 --> 00:00:43,979
+00:00:28,533 --> 00:00:43,978
 [Q11&12答案句C： flexible 工作机会] ⭐ ️【for a start = 首先（话语功能：引出第一个理由）】⭐️【be stuck with = 被迫接受；受……束缚】⭐️【juggle work with other responsibilities = 兼顾工作与其他责任】
 
 6
-00:00:43,979 --> 00:00:54,297
+00:00:43,978 --> 00:00:54,296
 [Q11&12干扰项E： 排除， cannot guarantee] ⭐ ️【a rural setting = 乡村环境】
 
 7
-00:00:54,297 --> 00:01:03,897
+00:00:54,296 --> 00:01:03,896
 [Q11&12答案句A： healthy lifestyle = active] ⭐ ️【a big plus = 一个很大的优点】
 
 8
-00:01:03,897 --> 00:01:09,480
+00:01:03,896 --> 00:01:09,480
 [Q11&12干扰项B： 高于平均薪资：排除：although ... variety]  
 
 9
-00:01:09,480 --> 00:01:21,035
+00:01:09,480 --> 00:01:21,034
 [Q11&12干扰项D： 出国工作机会，排除：depend on job] ⭐ ️【be keen to do = 很想做；愿意做】
 
 10
-00:01:21,035 --> 00:01:25,743
+00:01:21,034 --> 00:01:25,742
 (Q13&14)  
 
 11
-00:01:25,743 --> 00:01:31,555
+00:01:25,742 --> 00:01:31,555
 [Q13&14答案句C： difficult weather conditions]  
 
 12
-00:01:31,555 --> 00:01:39,880
+00:01:31,555 --> 00:01:39,879
 [Q13&14干扰项E： physical fitness：排除：that's not as important]  
 
 13
-00:01:39,880 --> 00:01:48,048
+00:01:39,879 --> 00:01:48,048
 [Q13&14干扰项A： increasing risk，排除： fewer work accident] ⭐ ️【health and safety = 职业健康与安全】⭐️【work-related accidents = 工伤事故；与工作有关的事故】
 
 14
-00:01:48,048 --> 00:01:59,353
+00:01:48,048 --> 00:01:59,352
 [Q13&14答案句B： remote = quiet] ⭐ ️【not for you = 不适合你】
 
 15
-00:01:59,353 --> 00:02:10,182
+00:01:59,352 --> 00:02:10,181
 [Q13&14干扰项D： cost of housing,首先cost没提及， 其次， 就算提到了housing， 最后都turns out fine] ⭐ ️【turn out fine = 最后结果不错；最终顺利解决】
 
 16
-00:02:10,182 --> 00:02:17,623
+00:02:10,181 --> 00:02:17,622
 (Q15（Matching）) ⭐ ️【on our books = 登记在册；在现有业务记录中】
 
 17
-00:02:17,623 --> 00:02:21,499
+00:02:17,622 --> 00:02:21,498
 ⭐ ️【commercial manager = 商务经理】
 
 18
-00:02:21,499 --> 00:02:28,559
+00:02:21,498 --> 00:02:28,558
  
 
 19
-00:02:28,559 --> 00:02:42,222
-[Q17答案句D： intensive work but also fun, past-paced = intensive,play hard = fun] ⭐ ️【a fast-paced environment = 节奏很快的环境】⭐️【low profit margins = 较低的利润率】⭐️【work hard, play hard = 努力工作，也尽情享受生活】
+00:02:28,558 --> 00:02:42,222
+[Q15答案句:D： intensive work but also fun, past-paced = intensive,play hard = fun] ⭐ ️【a fast-paced environment = 节奏很快的环境】⭐️【low profit margins = 较低的利润率】⭐️【work hard, play hard = 努力工作，也尽情享受生活】
 
 20
-00:02:42,222 --> 00:02:56,351
+00:02:42,222 --> 00:02:56,350
 (Q16) ⭐ ️【agronomist = 农艺师】⭐️【crop nutrition = 作物营养】⭐️【protection against pests = 虫害防治】⭐️【agricultural practices = 农业生产方式；耕作方式】
 
 21
-00:02:56,351 --> 00:03:08,616
+00:02:56,350 --> 00:03:08,616
 [Q16答案句F： chance for rapid promotion, 晋升的表达] ⭐ ️【make one’s way up the career ladder = 逐步晋升】⭐️【be expected of applicants = 是对申请者的要求】
 
 22
@@ -91,11 +91,11 @@
 [Q17干扰项：可能选成E， 因为 competitive salary 会误导成 earn more] ⭐ ️【in return = 作为回报】⭐️【a competitive salary = 有竞争力的薪资】
 
 24
-00:03:29,860 --> 00:03:36,089
+00:03:29,860 --> 00:03:36,088
 (Q18) ⭐ ️【a chain of garden centres = 连锁园艺中心】
 
 25
-00:03:36,089 --> 00:03:43,310
+00:03:36,088 --> 00:03:43,310
 [Q18答案句： you'll be visiting xxx = local travel involved] ⭐ ️【maintain high levels of customer service = 保持高水平的客户服务】
 
 26
