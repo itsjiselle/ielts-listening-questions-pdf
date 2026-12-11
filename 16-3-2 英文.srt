@@ -1,9 +1,9 @@
 1
-00:00:01,616 --> 00:00:03,215
+00:00:01,616 --> 00:00:03,214
 (Q11&12（多选）) Hello everyone.
 
 2
-00:00:03,215 --> 00:00:10,509
+00:00:03,214 --> 00:00:10,509
 My name's Megan Baker and I'm a recruitment consultant at AVT Recruitment specialists.
 
 3
@@ -15,71 +15,71 @@ Now, our company specialises in positions that involve working in the agricultur
 And these sectors do provide some very special career opportunities.
 
 5
-00:00:28,533 --> 00:00:43,979
+00:00:28,533 --> 00:00:43,978
 [Q11&12答案句C： flexible 工作机会] For a start, they often offer opportunities for those who don't want to be stuck with a 40-hour week, but need to juggle work with other responsibilities such as child care – and this is very important for many of our recruits.
 
 6
-00:00:43,979 --> 00:00:54,297
+00:00:43,978 --> 00:00:54,296
 [Q11&12干扰项E： 排除， cannot guarantee] Some people like working in a rural setting, surrounded by plants and trees instead of buildings, although we can't guarantee that.
 
 7
-00:00:54,297 --> 00:01:03,897
+00:00:54,296 --> 00:01:03,896
 [Q11&12答案句A： healthy lifestyle = active] But there are certainly health benefits, especially in jobs where you're not sitting all day looking at a screen, a big plus for many people.
 
 8
-00:01:03,897 --> 00:01:09,480
+00:01:03,896 --> 00:01:09,480
 [Q11&12干扰项B： 高于平均薪资：排除：although ... variety] Salaries can sometimes be good too, although there's a lot of variety here.
 
 9
-00:01:09,480 --> 00:01:21,035
+00:01:09,480 --> 00:01:21,034
 [Q11&12干扰项D： 出国工作机会，排除：depend on job] And you may have the opportunity in some types of jobs for travel overseas, although that obviously depends on the job, and not everyone is keen to do it.
 
 10
-00:01:21,035 --> 00:01:25,743
+00:01:21,034 --> 00:01:25,742
 (Q13&14) Of course, working outdoors does have its challenges.
 
 11
-00:01:25,743 --> 00:01:31,555
+00:01:25,742 --> 00:01:31,555
 [Q13&14答案句C： difficult weather conditions] It's fine in summer, but can be extremely unpleasant when it's cold and windy.
 
 12
-00:01:31,555 --> 00:01:39,880
+00:01:31,555 --> 00:01:39,879
 [Q13&14干扰项E： physical fitness：排除：that's not as important] You may need to be pretty fit for some jobs, though with modern technology that's not as important as it once was.
 
 13
-00:01:39,880 --> 00:01:48,048
+00:01:39,879 --> 00:01:48,048
 [Q13&14干扰项A： increasing risk，排除： fewer work accident] And standards of health and safety are much higher now than they used to be, so there are fewer work-related accidents.
 
 14
-00:01:48,048 --> 00:01:59,353
+00:01:48,048 --> 00:01:59,352
 [Q13&14答案句B： remote = quiet] But if you like a lively city environment surrounded by lots of people, these jobs are probably not for you – they're often in pretty remote areas.
 
 15
-00:01:59,353 --> 00:02:10,182
+00:01:59,352 --> 00:02:10,181
 [Q13&14干扰项D： cost of housing,首先cost没提及， 其次， 就算提到了housing， 最后都turns out fine] And some people worry about finding a suitable place to live, but in our experience, this usually turns out fine.
 
 16
-00:02:10,182 --> 00:02:17,623
+00:02:10,181 --> 00:02:17,622
 (Q15（Matching）) Now let me tell you about some of the exciting jobs that we have on our books right now.
 
 17
-00:02:17,623 --> 00:02:21,499
+00:02:17,622 --> 00:02:21,498
 One is for a fresh food commercial manager.
 
 18
-00:02:21,499 --> 00:02:28,559
+00:02:21,498 --> 00:02:28,558
 Our client here is a very large fresh food producer supplying a range of top supermarkets.
 
 19
-00:02:28,559 --> 00:02:42,222
-[Q17答案句D： intensive work but also fun, past-paced = intensive,play hard = fun] They operate in a very fast-paced environment with low profit margins – the staff there work hard, but they play hard as well, so if you've a sociable personality this may be for you.
+00:02:28,558 --> 00:02:42,222
+[Q15答案句:D： intensive work but also fun, past-paced = intensive,play hard = fun] They operate in a very fast-paced environment with low profit margins – the staff there work hard, but they play hard as well, so if you've a sociable personality this may be for you.
 
 20
-00:02:42,222 --> 00:02:56,351
+00:02:42,222 --> 00:02:56,350
 (Q16) We have an exciting post as an agronomist advising farmers on issues such as crop nutrition, protection against pests, and the latest legislation on farming and agricultural practices.
 
 21
-00:02:56,351 --> 00:03:08,616
+00:02:56,350 --> 00:03:08,616
 [Q16答案句F： chance for rapid promotion, 晋升的表达] There are good opportunities for the right person to quickly make their way up the career ladder, but a deep knowledge of the agricultural sector is expected of applicants.
 
 22
@@ -91,11 +91,11 @@ Our client here is a very large fresh food producer supplying a range of top sup
 [Q17干扰项：可能选成E， 因为 competitive salary 会误导成 earn more] You need to have experience in administration, planning and buying in the fresh produce industry, and in return will receive a very competitive salary.
 
 24
-00:03:29,860 --> 00:03:36,089
+00:03:29,860 --> 00:03:36,088
 (Q18) We have also received a request for a sales manager for a chain of garden centres.
 
 25
-00:03:36,089 --> 00:03:43,310
+00:03:36,088 --> 00:03:43,310
 [Q18答案句： you'll be visiting xxx = local travel involved] You will be visiting centres in the region to ensure their high levels of customer service are maintained.
 
 26
