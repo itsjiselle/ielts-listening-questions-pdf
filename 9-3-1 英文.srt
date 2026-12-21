@@ -1,0 +1,363 @@
+1
+00:00:00,000 --> 00:02:05,810
+PART 1
+
+2
+00:02:05,810 --> 00:02:08,420
+MAN: Greek Island Holidays, can I help you?
+
+3
+00:02:08,420 --> 00:02:16,540
+WOMAN: Yes, I hope so. I have a friend who's just come back from Corfu and she's recommended some apartments in Arilas.
+
+4
+00:02:16,540 --> 00:02:19,210
+She thought they might be on your list.
+
+5
+00:02:19,210 --> 00:02:22,510
+MAN: Arilas, Arilas, let me see.
+
+6
+00:02:22,510 --> 00:02:24,870
+Can you give me the names?
+
+7
+00:02:24,870 --> 00:02:28,570
+WOMAN: Yes, the first's Rose Garden Apartments.
+
+8
+00:02:28,570 --> 00:02:32,740
+I'd like to go with another friend in the last week of October.
+
+9
+00:02:32,740 --> 00:02:37,450
+MAN: Well, we've got a lovely studio flat available at that time.
+
+10
+00:02:37,450 --> 00:02:43,110
+I'm sure you'd enjoy the entertainment programme there too, with Greek dancing in the restaurant.
+
+11
+00:02:43,110 --> 00:02:45,070
+WOMAN: And the cost for each of us?
+
+12
+00:02:45,070 --> 00:02:47,050
+MAN: £219.
+
+13
+00:02:47,050 --> 00:02:48,970
+WOMAN: That sounds very reasonable!
+
+14
+00:02:48,970 --> 00:02:52,430
+I'm just jotting down some notes.
+
+15
+00:02:52,430 --> 00:02:56,500
+Now the second one she mentioned was called Blue Bay.
+
+16
+00:02:56,500 --> 00:03:03,780
+MAN: Blue Bay? Yes, in fact that's very popular and it has some special features.
+
+17
+00:03:03,780 --> 00:03:04,540
+WOMAN: Really?
+
+18
+00:03:04,540 --> 00:03:08,630
+MAN: The main attraction is the large swimming pool with salt water.
+
+19
+00:03:08,630 --> 00:03:10,670
+WOMAN: Much healthier, I understand.
+
+20
+00:03:10,670 --> 00:03:22,970
+MAN: That's right. And it isn't far from the beach, either - only 300 metres, and only around half a kilometre to some shops, so you don't have to be too energetic.
+
+21
+00:03:22,970 --> 00:03:25,650
+WOMAN: Is it much more expensive than the first one?
+
+22
+00:03:25,650 --> 00:03:36,600
+MAN: Let me just check. I think at the time you want to go it's around £260 - no £275 to be exact.
+
+23
+00:03:36,600 --> 00:03:38,300
+WOMAN: Right, I've got that.
+
+24
+00:03:38,300 --> 00:03:41,900
+Now there are just two more apartments to ask you about.
+
+25
+00:03:41,900 --> 00:03:44,620
+Um, I can't read my own writing!
+
+26
+00:03:44,620 --> 00:03:47,930
+Something to do with sun … Sunshine, is it?
+
+27
+00:03:47,930 --> 00:03:50,980
+MAN: I think you meant the Sunshade Apartments.
+
+28
+00:03:50,980 --> 00:03:52,800
+They're on a mountainside.
+
+29
+00:03:52,800 --> 00:03:54,400
+WOMAN: Any special features?
+
+30
+00:03:54,400 --> 00:03:59,800
+MAN: Yes, each room has its own sun terrace and there are shared barbecue facilities.
+
+31
+00:03:59,800 --> 00:04:01,510
+WOMAN: Sounds lovely!
+
+32
+00:04:01,510 --> 00:04:03,870
+MAN: Yes, it is rather well-equipped.
+
+33
+00:04:03,870 --> 00:04:08,410
+It also provides water sports - it has its own beach.
+
+34
+00:04:08,410 --> 00:04:10,990
+There are facilities for water-skiing.
+
+35
+00:04:10,990 --> 00:04:14,130
+WOMAN: Any kite-surfing? My friend's quite keen.
+
+36
+00:04:14,130 --> 00:04:18,890
+MAN: Not at the hotel but I'm sure you'll find some in Arilas.
+
+37
+00:04:18,890 --> 00:04:21,780
+There's also satellite TV in the apartments.
+
+38
+00:04:21,780 --> 00:04:23,910
+WOMAN: And how much is that one?
+
+39
+00:04:23,910 --> 00:04:27,660
+MAN: £490 with two sharing.
+
+40
+00:04:27,660 --> 00:04:30,760
+WOMAN: You mean £245 each?
+
+41
+00:04:30,760 --> 00:04:37,470
+MAN: I'm afraid not! Each person has to pay that amount and there must be at least two in an apartment.
+
+42
+00:04:37,470 --> 00:04:41,260
+WOMAN: I don't think that would be within our budget, unfortunately.
+
+43
+00:04:41,260 --> 00:04:45,100
+And the last one sounds a bit expensive too - the Grand!
+
+44
+00:04:45,100 --> 00:04:47,820
+MAN: Actually it's quite reasonable.
+
+45
+00:04:47,820 --> 00:04:53,160
+It's an older style house with Greek paintings in every room, and a balcony outside.
+
+46
+00:04:53,160 --> 00:04:55,360
+WOMAN: Sounds nice. What are the views like?
+
+47
+00:04:55,360 --> 00:05:03,670
+MAN: Well, there are forests all round and they hide a supermarket just down the road, so that's very useful for all your shopping needs.
+
+48
+00:05:03,670 --> 00:05:05,860
+There's a disco in the area too.
+
+49
+00:05:05,860 --> 00:05:07,160
+WOMAN: And the price?
+
+50
+00:05:07,160 --> 00:05:15,020
+MAN: £319 at that time, but if you leave it till November it goes down by 40%.
+
+51
+00:05:15,020 --> 00:05:17,420
+WOMAN: Too late, I'm afraid.
+
+52
+00:05:17,420 --> 00:05:21,680
+MAN: Well, why don't I send you a brochure with full details, Ms …?
+
+53
+00:05:21,680 --> 00:05:27,350
+WOMAN: Nash. But don't worry about that, I'm coming to Upminster soon and I'll call and get one.
+
+54
+00:05:27,350 --> 00:05:29,490
+I just wanted to get an idea first.
+
+55
+00:05:29,490 --> 00:06:20,910
+MAN: Well, that's fine. We've got plenty here when you come.
+
+56
+00:06:20,910 --> 00:06:25,730
+WOMAN: If you've got a minute, could I just check a couple of points about insurance?
+
+57
+00:06:25,730 --> 00:06:29,820
+I got one policy through the post but I'd like to see if yours is better.
+
+58
+00:06:29,820 --> 00:06:32,580
+MAN: Fine. What would you like to know?
+
+59
+00:06:32,580 --> 00:06:37,520
+WOMAN: Well, the one I've got has benefits and then the maximum amount you can claim.
+
+60
+00:06:37,520 --> 00:06:39,140
+Is that like yours?
+
+61
+00:06:39,140 --> 00:06:42,100
+MAN: Yes, that's how most of them are.
+
+62
+00:06:42,100 --> 00:06:44,350
+WOMAN: Well, the first thing is cancellation.
+
+63
+00:06:44,350 --> 00:06:49,360
+If the holiday's cancelled on the policy I've got, you can claim £8,000.
+
+64
+00:06:49,360 --> 00:06:51,570
+MAN: We can improve on that, Ms Nash.
+
+65
+00:06:51,570 --> 00:06:56,250
+For Greek Island holidays, our maximum is £10,000.
+
+66
+00:06:56,250 --> 00:07:01,600
+WOMAN: That's good - of course our holiday won't even cost £1,000 together!
+
+67
+00:07:01,600 --> 00:07:04,320
+MAN: It's still sensible to have good cover.
+
+68
+00:07:04,320 --> 00:07:07,860
+Now, if you go to hospital, we allow £600.
+
+69
+00:07:07,860 --> 00:07:09,540
+WOMAN: Yes, mine's similar.
+
+70
+00:07:09,540 --> 00:07:13,350
+MAN: And we also allow a relative to travel to your holiday resort.
+
+71
+00:07:13,350 --> 00:07:17,340
+WOMAN: My policy just says their representative will help you.
+
+72
+00:07:17,340 --> 00:07:19,730
+MAN: You can see there's another difference there.
+
+73
+00:07:19,730 --> 00:07:22,430
+And what happens if you don't get on the plane?
+
+74
+00:07:22,430 --> 00:07:25,770
+WOMAN: Nothing, as far as I can see on this form.
+
+75
+00:07:25,770 --> 00:07:29,060
+MAN: Don't you have missed departure?
+
+76
+00:07:29,060 --> 00:07:32,300
+WOMAN: No, I'll just jot that down.
+
+77
+00:07:32,300 --> 00:07:36,770
+MAN: We pay up to £1,000 for that, depending on the reason.
+
+78
+00:07:36,770 --> 00:07:45,810
+And we're particularly generous about loss of personal belongings - up to £3,000, but not more than £500 for a single item.
+
+79
+00:07:45,810 --> 00:07:47,910
+WOMAN: Then I'd better not take my laptop!
+
+80
+00:07:47,910 --> 00:07:50,060
+MAN: Not unless you insure it separately.
+
+81
+00:07:50,060 --> 00:07:53,960
+WOMAN: OK - thanks very much for your time - you've really been helpful.
+
+82
+00:07:53,960 --> 00:07:56,780
+Can I get back to you? Your name is?
+
+83
+00:07:56,780 --> 00:08:02,560
+MAN: Ben - Ludlow. That's L-U-D-L-O-W.
+
+84
+00:08:02,560 --> 00:08:04,730
+I'm the Assistant Manager here.
+
+85
+00:08:04,730 --> 00:08:06,130
+I'll give you my number.
+
+86
+00:08:06,130 --> 00:08:15,100
+It's 081260 543216.
+
+87
+00:08:15,100 --> 00:08:22,050
+WOMAN: But didn't I phone 081260 567294?
+
+88
+00:08:22,050 --> 00:08:23,800
+That's what I've got on the paper.
+
+89
+00:08:23,800 --> 00:08:25,500
+MAN: That's the main switchboard.
+
+90
+00:08:25,500 --> 00:08:27,560
+I've given you my direct line.
+
+91
+00:08:27,560 --> 00:08:29,850
+WOMAN: Right, thank you ...
