@@ -1,247 +1,228 @@
 1
-00:00:00,000 --> 00:01:40,140
-PART 1
+00:01:40,140 --> 00:01:41,219
+(Q1（notes）) AGENT: Good morning.
 
 2
-00:01:40,140 --> 00:01:41,220
-AGENT: Good morning.
-
-3
-00:01:41,220 --> 00:01:46,880
+00:01:41,219 --> 00:01:46,879
 STUDENT: Oh, good morning. Is this ... er ... room number 26?
 
-4
-00:01:46,880 --> 00:01:48,170
+3
+00:01:46,879 --> 00:01:48,170
 AGENT: Yes, that's right.
 
-5
-00:01:48,170 --> 00:01:50,960
+4
+00:01:48,170 --> 00:01:50,959
 STUDENT: So is this the Student Job Centre?
 
-6
-00:01:50,960 --> 00:01:53,760
+5
+00:01:50,959 --> 00:01:53,760
 AGENT: It certainly is. How can I help you?
 
-7
+6
 00:01:53,760 --> 00:01:58,810
 STUDENT: Well, actually I'm looking for a job - a part-time job.
 
-8
+7
 00:01:58,810 --> 00:02:01,040
 Do you have anything available at the moment?
 
-9
-00:02:01,040 --> 00:02:04,580
+8
+00:02:01,040 --> 00:02:04,579
 AGENT: Ah, yes ... Are you a registered student?
 
-10
-00:02:04,580 --> 00:02:07,990
+9
+00:02:04,579 --> 00:02:07,989
 I'm afraid this service is only available to full-time students.
 
-11
-00:02:07,990 --> 00:02:11,650
-STUDENT: Yes ... I am. I'm doing a degree in Business Studies.
+10
+00:02:07,989 --> 00:02:11,650
+[Q1答案句] STUDENT: Yes ... I am. I'm doing a degree in Business Studies.
 
-12
+11
 00:02:11,650 --> 00:02:13,780
 Here's my student card.
 
-13
+12
 00:02:13,780 --> 00:02:15,620
-AGENT: Which year are you in?
+(Q2) AGENT: Which year are you in?
+
+13
+00:02:15,620 --> 00:02:22,150
+[Q2答案句] STUDENT: Well ... I've been at uni for four years but I'm in the Third Year because I took last year off.
 
 14
-00:02:15,620 --> 00:02:22,150
-STUDENT: Well ... I've been at uni for four years but I'm in the Third Year because I took last year off.
+00:02:22,150 --> 00:02:28,229
+(Q3（table）) AGENT: Right ... well, let's just have a look at what positions are available at the moment.
 
 15
-00:02:22,150 --> 00:02:28,230
-AGENT: Right ... well, let's just have a look at what positions are available at the moment.
+00:02:28,229 --> 00:02:35,669
+[Q3答案句] There's a job working at the reception desk at the Sports Centre, for three evenings a week - that's Wednesdays, Thursdays and Fridays.
 
 16
-00:02:28,230 --> 00:02:35,670
-There's a job working at the reception desk at the Sports Centre, for three evenings a week - that's Wednesdays, Thursdays and Fridays.
-
-17
-00:02:35,670 --> 00:02:43,050
+00:02:35,669 --> 00:02:43,050
 STUDENT: That sounds like fun but unfortunately I have evening lectures - so that's not possible, I'm afraid.
 
-18
+17
 00:02:43,050 --> 00:02:45,620
-Is there anything during the day?
+(Q4) Is there anything during the day?
 
-19
-00:02:45,620 --> 00:02:48,510
+18
+00:02:45,620 --> 00:02:48,509
 AGENT: OK, that's no good then.
 
-20
-00:02:48,510 --> 00:02:54,350
-Um. What about cleaning? There's a position for a cleaner at the Child Care Centre.
+19
+00:02:48,509 --> 00:02:54,349
+[Q4答案句：无需等回答or确认信号 这里仅作登记] Um. What about cleaning? There's a position for a cleaner at the Child Care Centre.
 
-21
-00:02:54,350 --> 00:02:55,190
+20
+00:02:54,349 --> 00:02:55,189
 STUDENT: Right ...
 
-22
-00:02:55,190 --> 00:02:59,230
-AGENT: But you'd need to be there at 6 am. Does that appeal?
+21
+00:02:55,189 --> 00:02:59,229
+(Q5) AGENT: But you'd need to be there at 6 am. Does that appeal?
 
-23
-00:02:59,230 --> 00:03:01,910
+22
+00:02:59,229 --> 00:03:01,909
 STUDENT: Six o'clock in the morning!
 
-24
-00:03:01,910 --> 00:03:04,580
+23
+00:03:01,909 --> 00:03:04,580
 Oh, that's far too early for me, I'm afraid.
 
-25
-00:03:04,580 --> 00:03:06,890
+24
+00:03:04,580 --> 00:03:06,889
 I'd never make it that early in the morning.
 
+25
+00:03:06,889 --> 00:03:18,509
+[Q5答案句] AGENT: Mmm ... Well - there was a position going in the Computer Lab for three days a week that might be OK.Ah, here it is! No, it's in the Library, not the Lab.
+
 26
-00:03:06,890 --> 00:03:14,000
-AGENT: Mmm ... Well - there was a position going in the Computer Lab for three days a week that might be OK.
-
-27
-00:03:14,000 --> 00:03:18,510
-Ah, here it is! No, it's in the Library, not the Lab.
-
-28
-00:03:18,510 --> 00:03:24,450
+00:03:18,509 --> 00:03:24,449
 Clerical Assistant required - I think it mostly involves putting the books back on the shelves.
 
-29
-00:03:24,450 --> 00:03:28,590
+27
+00:03:24,449 --> 00:03:28,590
 Oh no - hang on. It's for Wednesday and Friday evenings again.
 
-30
-00:03:28,590 --> 00:03:31,200
+28
+00:03:28,590 --> 00:03:31,199
 STUDENT: NO - I can't manage that because of the lectures.
 
-31
-00:03:31,200 --> 00:03:34,920
+29
+00:03:31,199 --> 00:03:34,919
 AGENT: OK, I'm getting the idea.
 
-32
-00:03:34,920 --> 00:04:23,720
+30
+00:03:34,919 --> 00:04:23,720
 Look, I'll just get a few details from you anyway, and then we can check through the list and see what comes up.
 
-33
+31
 00:04:23,720 --> 00:04:28,670
-AGENT: We'll fill in the personal details on this application form first, if that's OK?
+(Q6（form）) AGENT: We'll fill in the personal details on this application form first, if that's OK?
 
-34
-00:04:28,670 --> 00:04:29,760
+32
+00:04:28,670 --> 00:04:29,759
 STUDENT: Yes, that's fine.
 
-35
-00:04:29,760 --> 00:04:31,640
+33
+00:04:29,759 --> 00:04:31,639
 AGENT: Now, what's your name again?
 
-36
-00:04:31,640 --> 00:04:36,420
+34
+00:04:31,639 --> 00:04:36,420
 STUDENT: Anita Newman - that's N-E-W-M-A-N.
 
-37
-00:04:36,420 --> 00:04:38,190
+35
+00:04:36,420 --> 00:04:38,189
 AGENT: And your address, Anita?
 
+36
+00:04:38,189 --> 00:04:42,949
+[Q6答案句] STUDENT: I'm in one of the Halls of Residence for post-graduate students, you know, International House.
+
+37
+00:04:42,949 --> 00:04:51,500
+(Q7) [Q7答案句] AGENT: OK - that's easy. What's your room number there?STUDENT: Room B569 - no sorry B659.
+
 38
-00:04:38,190 --> 00:04:42,950
-STUDENT: I'm in one of the Halls of Residence for post-graduate students, you know, International House.
-
-39
-00:04:42,950 --> 00:04:46,260
-AGENT: OK - that's easy. What's your room number there?
-
-40
-00:04:46,260 --> 00:04:51,500
-STUDENT: Room B569 - no sorry B659.
-
-41
 00:04:51,500 --> 00:04:53,100
 I always get that wrong.
 
-42
+39
 00:04:53,100 --> 00:04:54,800
 I haven't been living there very long.
 
-43
-00:04:54,800 --> 00:04:56,320
-AGENT: Do you have any other skills?
+40
+00:04:54,800 --> 00:04:56,319
+(Q8) AGENT: Do you have any other skills?
 
-44
-00:04:56,320 --> 00:04:58,330
+41
+00:04:56,319 --> 00:04:58,329
 Typing, languages, that sort of thing?
 
-45
-00:04:58,330 --> 00:05:00,450
+42
+00:04:58,329 --> 00:05:00,449
 STUDENT: Well, I speak some Japanese.
 
-46
-00:05:00,450 --> 00:05:03,440
+43
+00:05:00,449 --> 00:05:03,439
 AGENT: Right, I'll make a note of that.
 
-47
-00:05:03,440 --> 00:05:06,380
+44
+00:05:03,439 --> 00:05:06,379
 Now - let's see what else is available.
 
-48
-00:05:06,380 --> 00:05:08,390
-What do you think of administrative work?
+45
+00:05:06,379 --> 00:05:14,110
+[Q8答案句] What do you think of administrative work?There is a position for an Office Assistant at the English Language Centre.
 
-49
-00:05:08,390 --> 00:05:14,110
-There is a position for an Office Assistant at the English Language Centre.
-
-50
-00:05:14,110 --> 00:05:15,780
+46
+00:05:14,110 --> 00:05:15,779
 STUDENT: That sounds interesting.
 
-51
-00:05:15,780 --> 00:05:21,240
-AGENT: It's for 3 days a week - Monday, Friday and Saturday mornings. Interested?
+47
+00:05:15,779 --> 00:05:21,240
+(Q9) AGENT: It's for 3 days a week - Monday, Friday and Saturday mornings. Interested?
 
-52
+48
 00:05:21,240 --> 00:05:25,050
 STUDENT: Mmm. I was hoping to have Saturdays free.
 
-53
-00:05:25,050 --> 00:05:30,400
+49
+00:05:25,050 --> 00:05:30,399
 But I need the work so ... can you tell me what the job involves?
 
-54
-00:05:30,400 --> 00:05:36,060
-AGENT: Yes, sure. It says here that you'll be required to deal with student enquiries and answer the phone.
+50
+00:05:30,399 --> 00:05:36,060
+[Q9答案句] AGENT: Yes, sure. It says here that you'll be required to deal with student enquiries and answer the phone.
 
-55
-00:05:36,060 --> 00:05:39,080
+51
+00:05:36,060 --> 00:05:39,079
 STUDENT: I'm sure I can handle all that without a problem.
 
-56
-00:05:39,080 --> 00:05:42,700
-AGENT: Great. Well, would you like me to arrange an interview for you?
+52
+00:05:39,079 --> 00:05:42,699
+(Q10) AGENT: Great. Well, would you like me to arrange an interview for you?
 
-57
-00:05:42,700 --> 00:05:44,880
+53
+00:05:42,699 --> 00:05:44,879
 Say, Friday morning, around ten?
 
-58
-00:05:44,880 --> 00:05:47,290
+54
+00:05:44,879 --> 00:05:47,290
 STUDENT: Could we make it a bit later?
 
-59
-00:05:47,290 --> 00:05:50,780
-Unfortunately, I've got something to do at ten. Would that be OK?
+55
+00:05:47,290 --> 00:05:54,410
+[Q10答案句（确认回答是很轻的一声） 但可以继续听完] Unfortunately, I've got something to do at ten. Would that be OK?AGENT: Not a problem. How about eleven thirty?
 
-60
-00:05:50,780 --> 00:05:54,410
-AGENT: Not a problem. How about eleven thirty?
-
-61
+56
 00:05:54,410 --> 00:05:55,910
 Hope it works out for you Anita.
 
-62
-00:05:55,910 --> 00:05:58,440
+57
+00:05:55,910 --> 00:05:58,410
 STUDENT: Me too. And thanks for all your help.
+

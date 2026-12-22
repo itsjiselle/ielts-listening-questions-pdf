@@ -1,0 +1,57 @@
+AGENT: Good morning. 工作人员：早上好。
+STUDENT: Oh, good morning. Is this ... er ... room number 26? 学生：哦，早上好。请问这里是……呃……26号房间吗？
+AGENT: Yes, that's right. 工作人员：是的，没错。
+STUDENT: So is this the Student Job Centre? 学生：那这里就是学生就业服务中心了？
+AGENT: It certainly is. How can I help you? 工作人员：对，就是这里。有什么能帮你的吗？
+STUDENT: Well, actually I'm looking for a job - a part-time job. 学生：嗯，其实我想找份工作，一份兼职。
+Do you have anything available at the moment? 现在有什么空缺吗？ ⭐ 【have anything available = 有空缺的岗位（此处指招聘）】
+AGENT: Ah, yes ... Are you a registered student? 工作人员：啊，有的……你是在校注册的学生吗？ ⭐ 【registered student = 已正式注册的在校生】
+I'm afraid this service is only available to full-time students. 不好意思，这项服务只对全日制学生开放。 ⭐ 【be available to = 可供……使用；向……开放】
+STUDENT: Yes ... I am. I'm doing a degree in Business Studies. 学生：是的，我是全日制学生。我正在攻读商科的学位。 ⭐ 【do a degree in = 攻读……专业的学位】
+Here's my student card. 这是我的学生证。
+AGENT: Which year are you in? 工作人员：你读大几了？
+STUDENT: Well ... I've been at uni for four years but I'm in the Third Year because I took last year off. 学生：嗯……我上大学已经四年了，不过现在读大三，因为我去年休学了一年。 ⭐ 【uni = 大学（口语）】【take a year off = 暂停学业或工作一年】
+AGENT: Right ... well, let's just have a look at what positions are available at the moment. 工作人员：好的……那我们来看看目前有哪些职位空缺。 ⭐ 【position = 职位；岗位】
+There's a job working at the reception desk at the Sports Centre, for three evenings a week - that's Wednesdays, Thursdays and Fridays. 体育中心的前台有个岗位，每周要上三个晚班，分别是周三、周四和周五。 ⭐ 【reception desk = 接待处；前台】
+STUDENT: That sounds like fun but unfortunately I have evening lectures - so that's not possible, I'm afraid. 学生：听起来挺有意思的，可惜我晚上有课，恐怕做不了。
+Is there anything during the day? 有白天的工作吗？
+AGENT: OK, that's no good then. 工作人员：好吧，那这份工作就不合适了。 ⭐ 【that's no good = 那不行；那不合适】
+Um. What about cleaning? There's a position for a cleaner at the Child Care Centre. 嗯，做保洁怎么样？托儿中心在招一名保洁员。
+STUDENT: Right ... 学生：嗯……
+AGENT: But you'd need to be there at 6 am. Does that appeal? 工作人员：不过你得早上六点就到那儿。你对这份工作有兴趣吗？ ⭐ 【does that appeal? = 你对此感兴趣吗？】
+STUDENT: Six o'clock in the morning! 学生：早上六点！
+Oh, that's far too early for me, I'm afraid. 哎呀，这对我来说实在太早了。 ⭐ 【far too early = 早得太多；实在太早】
+I'd never make it that early in the morning. 早上那么早，我肯定赶不到。 ⭐ 【make it = 及时赶到】
+AGENT: Mmm ... Well - there was a position going in the Computer Lab for three days a week that might be OK.Ah, here it is! No, it's in the Library, not the Lab. 工作人员：嗯……我记得计算机实验室有个空缺，每周工作三天，可能挺合适。啊，找到了！不对，是在图书馆，不是实验室。 ⭐ 【a position going = 一个正在招人的岗位】
+Clerical Assistant required - I think it mostly involves putting the books back on the shelves. 招聘文员助理。我想主要就是把书放回书架上。 ⭐ 【clerical assistant = 文员助理】【involve doing something = 需要做某事；工作内容包括……】
+Oh no - hang on. It's for Wednesday and Friday evenings again. 哎，不对，等一下。这份工作又是周三和周五晚上上班。 ⭐ 【hang on = 等一下（此处表示突然发现问题）】
+STUDENT: NO - I can't manage that because of the lectures. 学生：不行，我晚上有课，时间安排不过来。 ⭐ 【can't manage that = 做不到；此处指时间上安排不开】
+AGENT: OK, I'm getting the idea. 工作人员：好，我大概明白你的情况了。 ⭐ 【get the idea = 大致明白是怎么回事】
+Look, I'll just get a few details from you anyway, and then we can check through the list and see what comes up. 这样吧，我还是先登记一下你的情况，然后我们再把清单过一遍，看看能找到什么合适的工作。 ⭐ 【check through = 逐一查看】【see what comes up = 看看会有什么机会】
+AGENT: We'll fill in the personal details on this application form first, if that's OK? 工作人员：我们先填一下这张申请表上的个人信息，可以吗？
+STUDENT: Yes, that's fine. 学生：可以，没问题。
+AGENT: Now, what's your name again? 工作人员：对了，你叫什么名字来着？ ⭐ 【what's your name again? = 你叫什么名字来着？（请对方再说一遍）】
+STUDENT: Anita Newman - that's N-E-W-M-A-N. 学生：安妮塔·纽曼，姓氏拼作 N-E-W-M-A-N。
+AGENT: And your address, Anita? 工作人员：安妮塔，你的住址呢？
+STUDENT: I'm in one of the Halls of Residence for post-graduate students, you know, International House. 学生：我住在其中一栋研究生宿舍，就是国际学生公寓。 ⭐ 【hall of residence = 大学生宿舍楼】【post-graduate student = 研究生】
+AGENT: OK - that's easy. What's your room number there?STUDENT: Room B569 - no sorry B659. 工作人员：好，那就简单了。你住几号房？学生：B569室，不好意思，说错了，是B659室。
+I always get that wrong. 我老是把房间号弄错。 ⭐ 【get something wrong = 把某事弄错】
+I haven't been living there very long. 我搬过去还没多久。
+AGENT: Do you have any other skills? 工作人员：你还有什么其他技能吗？
+Typing, languages, that sort of thing? 比如打字、外语之类的？
+STUDENT: Well, I speak some Japanese. 学生：嗯，我会说一点日语。
+AGENT: Right, I'll make a note of that. 工作人员：好的，我记一下。 ⭐ 【make a note of = 记下；记录】
+Now - let's see what else is available. 现在我们看看还有什么工作。
+What do you think of administrative work?There is a position for an Office Assistant at the English Language Centre. 你觉得做行政工作怎么样？英语语言中心在招一名办公室助理。 ⭐ 【administrative work = 行政工作】
+STUDENT: That sounds interesting. 学生：听起来挺有意思的。
+AGENT: It's for 3 days a week - Monday, Friday and Saturday mornings. Interested? 工作人员：每周工作三天，周一、周五和周六的上午。有兴趣吗？
+STUDENT: Mmm. I was hoping to have Saturdays free. 学生：嗯，我本来是想把周六空出来的。 ⭐ 【have Saturdays free = 每周六都不用工作，能自由安排时间】
+But I need the work so ... can you tell me what the job involves? 不过我确实需要工作，所以……您能告诉我这份工作具体要做些什么吗？
+AGENT: Yes, sure. It says here that you'll be required to deal with student enquiries and answer the phone. 工作人员：当然可以。这里写着，你需要解答学生的咨询，还要接听电话。 ⭐ 【be required to do something = 按要求须做某事】【deal with student enquiries = 解答学生的咨询】
+STUDENT: I'm sure I can handle all that without a problem. 学生：这些我肯定都能应付，没问题。 ⭐ 【handle = 处理；应付】
+AGENT: Great. Well, would you like me to arrange an interview for you? 工作人员：太好了。那要我帮你安排面试吗？
+Say, Friday morning, around ten? 比如说，周五上午十点左右怎么样？ ⭐ 【say = 比如说（用于提出建议或举例）】
+STUDENT: Could we make it a bit later? 学生：能把时间往后推一点吗？ ⭐ 【make it a bit later = 把约定时间稍微往后推】
+Unfortunately, I've got something to do at ten. Would that be OK?AGENT: Not a problem. How about eleven thirty? 不巧我十点有事。晚一点可以吗？工作人员：没问题。十一点半怎么样？
+Hope it works out for you Anita. 安妮塔，希望你一切顺利。 ⭐ 【work out for somebody = 事情对某人而言进展顺利；如愿以偿】
+STUDENT: Me too. And thanks for all your help. 学生：我也这么希望。谢谢您帮了我这么多。
