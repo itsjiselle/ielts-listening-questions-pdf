@@ -1,6 +1,6 @@
 1
 00:02:05,810 --> 00:02:08,419
-(Qexample) MAN: Greek Island Holidays, can I help you?
+(Q1（Table）) MAN: Greek Island Holidays, can I help you?
 
 2
 00:02:08,419 --> 00:02:16,539
@@ -36,7 +36,7 @@ I'm sure you'd enjoy the entertainment programme there too, with Greek dancing i
 
 10
 00:02:43,110 --> 00:02:45,069
-(Q1（Table）) WOMAN: And the cost for each of us?
+[Q1定位词] WOMAN: And the cost for each of us?
 
 11
 00:02:45,069 --> 00:02:47,050
