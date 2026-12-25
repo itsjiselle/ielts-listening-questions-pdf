@@ -115,46 +115,50 @@ This can really help to reduce visitor pressure.
 [🟢Q37定位词] And then some basic rules to guide you-we'll have our own camp near a village, but remember never to camp on a site if you go on your own.
 
 30
-00:03:37,579 --> 00:03:45,692
-[Q37答案句] It may be disrespectful to the people of that culture, and certainly don't make fires, however romantic it may seem.
+00:03:37,579 --> 00:03:40,462
+[Q37答案句] It may be disrespectful to the people of that culture,&nbsp;
 
 31
-00:03:45,692 --> 00:03:52,491
-(Q38) [Q38答案句] It's really dangerous in dry areas, and you can easily burn priceless undiscovered material by doing so.
+00:03:40,462 --> 00:03:45,692
+(Q38) [Q38答案句] and certainly don't make fires, however romantic it may seem.
 
 32
+00:03:45,692 --> 00:03:52,491
+It's really dangerous in dry areas, and you can easily burn priceless undiscovered material by doing so.
+
+33
 00:03:52,491 --> 00:03:56,900
 (Q39) So, how are we going to enjoy the rock art on our field trip?
 
-33
+34
 00:03:56,900 --> 00:04:04,015
 [Q39答案句] By looking at it, drawing it and photographing it-NEVER by touching it or even tracing it.
 
-34
+35
 00:04:04,015 --> 00:04:07,699
 Rock art is fragile and precious.
 
-35
+36
 00:04:07,699 --> 00:04:14,342
 (Q40) Remember that climbing on rocks and in caves can destroy in a moment what has lasted for centuries.
 
-36
+37
 00:04:14,342 --> 00:04:17,482
 So no heroics in Namibia, please!
 
-37
+38
 00:04:17,482 --> 00:04:20,646
 Try to be extra careful and help others to be too.
 
-38
+39
 00:04:20,646 --> 00:04:31,531
 [Q40答案句 + Q40逻辑连接词] And lastly please don't even move rocks or branches to take photographs - you should leave the site intact -I'm sure I can rely on you to do that.
 
-39
+40
 00:04:31,531 --> 00:04:45,677
 Well, that's about all I want to say before today's first discussion, but if you have any questions please ask them now and don't forget you'll find some fascinating information about world-wide sites on the Internet.
 
-40
+41
 00:04:45,677 --> 00:04:48,177
 Right, first question then?
 
