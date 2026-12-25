@@ -1,207 +1,188 @@
 1
-00:00:00,000 --> 00:00:51,790
-PART 3
+00:00:51,789 --> 00:00:54,689
+(Q21（句子填空）) JULIE: Remind me, Trevor ... how long is the presentation?
 
 2
-00:00:51,790 --> 00:00:54,690
-JULIE: Remind me, Trevor ... how long is the presentation?
-
-3
-00:00:54,690 --> 00:00:57,090
+00:00:54,689 --> 00:00:57,090
 TREVOR: Dr White said three per hour.
 
-4
+3
 00:00:57,090 --> 00:00:59,170
 JULIE: So about twenty minutes?
 
-5
+4
 00:00:59,170 --> 00:01:02,140
 TREVOR: Well ... it'll be fifteen minutes per presentation.
 
+5
+00:01:02,140 --> 00:01:04,588
+[Q21答案句] JULIE: And five minutes for questions?
+
 6
-00:01:02,140 --> 00:01:04,589
-JULIE: And five minutes for questions?
+00:01:04,588 --> 00:01:10,900
+[Q22答案句] TREVOR: And is this one going to be assessed?JULIE: No ... not this time round ... because it's the first one ... you know.
 
 7
-00:01:04,589 --> 00:01:06,800
-TREVOR: And is this one going to be assessed?
-
-8
-00:01:06,800 --> 00:01:10,900
-JULIE: No ... not this time round ... because it's the first one ... you know.
-
-9
-00:01:10,900 --> 00:01:12,880
+00:01:10,900 --> 00:01:12,879
 TREVOR: Good news.
 
-10
-00:01:12,880 --> 00:01:15,650
-JULIE: Well, Trevor, what are we going to include?
+8
+00:01:12,879 --> 00:01:15,650
+(Q23（Matching）) JULIE: Well, Trevor, what are we going to include?
 
-11
+9
 00:01:15,650 --> 00:01:19,250
 TREVOR: Well ... Do you think we ought to give some historical background?
 
-12
+10
 00:01:19,250 --> 00:01:22,090
 JULIE: Oh no ... definitely not ... we won't have time!
 
-13
+11
 00:01:22,090 --> 00:01:29,760
-TREVOR: OK ... but I think we ought to say something about the geographical location ... cos not a lot of people know where the islands are ...
+[Q23定位句] TREVOR: OK ... but I think we ought to say something about the geographical location ... cos not a lot of people know where the islands are ...
 
-14
-00:01:29,760 --> 00:01:33,300
-JULIE: Yes ... OK ... I'll take notes, shall I?
+12
+00:01:29,760 --> 00:01:35,087
+[Q23答案句] JULIE: Yes ... OK ... I'll take notes, shall I?TREVOR: Yeah, that'll be a help ...
 
-15
-00:01:33,300 --> 00:01:35,100
-TREVOR: Yeah, that'll be a help ...
-
-16
-00:01:35,100 --> 00:01:39,800
+13
+00:01:35,087 --> 00:01:39,721
 JULIE: So ... geographical location ...
 
-17
-00:01:39,800 --> 00:01:43,800
-TREVOR: Then we ought to give an overview of the whole education system.
+14
+00:01:39,721 --> 00:01:43,591
+(Q24) TREVOR: Then we ought to give an overview of the whole education system.
 
-18
-00:01:43,800 --> 00:01:50,120
+15
+00:01:43,591 --> 00:01:50,120
 JULIE: Shouldn't we say something about the economy ... you know agricultural produce ... minerals and so forth?
 
-19
+16
 00:01:50,120 --> 00:01:53,950
-TREVOR: Well ... Dr White said we shouldn't go into that sort of detail.
+[Q24答案句] TREVOR: Well ... Dr White said we shouldn't go into that sort of detail.
 
-20
-00:01:53,950 --> 00:01:59,460
+17
+00:01:53,950 --> 00:01:59,459
 JULIE: But it's pretty important when you think about it ... you know because it does influence the education system ...
 
-21
-00:01:59,460 --> 00:02:02,120
+18
+00:01:59,459 --> 00:02:02,120
 TREVOR: Look ... let's think about that one later shall we?
 
-22
-00:02:02,120 --> 00:02:03,710
+19
+00:02:02,120 --> 00:02:03,709
 Let's see how we're doing for time ...
 
+20
+00:02:03,709 --> 00:02:10,473
+(Q25) [Q25答案句] JULIE: OK ... so ... general overview of education.TREVOR: Of course ...&nbsp;
+
+21
+00:02:10,473 --> 00:02:13,210
+(Q26) and then the role of English language ...
+
+22
+00:02:13,210 --> 00:02:19,819
+[Q26答案句] JULIE: Nope ... that goes in the Language Policy Seminar ... don't you remember?TREVOR: Are you sure?JULIE: Positive.
+
 23
-00:02:03,710 --> 00:02:09,679
-JULIE: OK ... so ... general overview of education.
-
-24
-00:02:09,679 --> 00:02:13,210
-TREVOR: Of course ... and then the role of English language ...
-
-25
-00:02:13,210 --> 00:02:17,530
-JULIE: Nope ... that goes in the Language Policy Seminar ... don't you remember?
-
-26
-00:02:17,530 --> 00:02:18,410
-TREVOR: Are you sure?
-
-27
-00:02:18,410 --> 00:02:19,820
-JULIE: Positive.
-
-28
-00:02:19,820 --> 00:03:04,020
+00:02:19,819 --> 00:03:04,020
 TREVOR: All right ... so those are the topics we're going to be ... to be covering ...
 
-29
+24
 00:03:04,020 --> 00:03:06,930
-JULIE: We need to think about what to prepare ...
+(Q27（table）) JULIE: We need to think about what to prepare ...
 
-30
-00:03:06,930 --> 00:03:13,260
+25
+00:03:06,930 --> 00:03:13,259
 Dr White said he wanted us to use plenty of visuals and things and we might as well try them out when we're not being assessed ...
 
-31
-00:03:13,260 --> 00:03:16,340
+26
+00:03:13,259 --> 00:03:16,340
 TREVOR: Well, the most important thing is the overhead projector ...
 
-32
+27
 00:03:16,340 --> 00:03:20,990
-JULIE: No problem ... we'll get that from the media room ... must remember to book it ...
+[Q27答案句] JULIE: No problem ... we'll get that from the media room ... must remember to book it ...
 
-33
-00:03:20,990 --> 00:03:23,200
-TREVOR: Well ... we'll need a map of course.
+28
+00:03:20,990 --> 00:03:23,199
+(Q28) TREVOR: Well ... we'll need a map of course.
 
-34
-00:03:23,200 --> 00:03:27,100
+29
+00:03:23,199 --> 00:03:27,099
 JULIE: Probably two ... one of the islands ... large scale.
 
-35
-00:03:27,100 --> 00:03:28,790
+30
+00:03:27,099 --> 00:03:28,789
 TREVOR: And one of West Africa.
 
-36
-00:03:28,790 --> 00:03:31,110
+31
+00:03:28,789 --> 00:03:31,110
 JULIE: Well, the West African one is no problem ...
 
-37
-00:03:31,110 --> 00:03:32,670
-There's one in the Resources Room.
+32
+00:03:31,110 --> 00:03:32,669
+[Q28答案句] There's one in the Resources Room.
 
-38
-00:03:32,670 --> 00:03:38,370
+33
+00:03:32,669 --> 00:03:38,370
 TREVOR: Oh yeah, of course, the resources room; the islands are going to be more of a problem.
 
-39
+34
 00:03:38,370 --> 00:03:45,250
-JULIE: Tell you what ... there's a very clear map of Santiago in that tourist brochure I showed you last week. Don't you remember it?
+(Q29) JULIE: Tell you what ... there's a very clear map of Santiago in that tourist brochure I showed you last week. Don't you remember it?
 
-40
-00:03:45,250 --> 00:03:49,390
+35
+00:03:45,250 --> 00:03:49,389
 TREVOR: Oh yeah ... that's right; we can just use the tourist brochure.
 
-41
-00:03:49,390 --> 00:03:53,440
+36
+00:03:49,389 --> 00:03:53,439
 JULIE: We also need statistics ... on several different things.
 
-42
-00:03:53,440 --> 00:03:54,640
+37
+00:03:53,439 --> 00:03:54,639
 TREVOR: Literacy rates.
 
-43
-00:03:54,640 --> 00:03:56,400
+38
+00:03:54,639 --> 00:03:56,400
 JULIE: Yes, and school places.
 
-44
+39
 00:03:56,400 --> 00:03:58,150
 TREVOR: How about the encyclopaedia?
 
-45
+40
 00:03:58,150 --> 00:04:00,300
 JULIE: Nah ... not up-to-date enough!
 
-46
+41
 00:04:00,300 --> 00:04:03,000
-TREVOR: Mmm ... why don't we call the embassy?
+[Q29答案句] TREVOR: Mmm ... why don't we call the embassy?
 
-47
+42
 00:04:03,000 --> 00:04:05,530
 JULIE: Oh ... someone's enthusiastic!
 
-48
-00:04:05,530 --> 00:04:07,630
+43
+00:04:05,530 --> 00:04:07,629
 TREVOR: Well ... if something's worth doing ...
 
-49
-00:04:07,630 --> 00:04:10,640
+44
+00:04:07,629 --> 00:04:10,639
 JULIE: I know ... it's worth doing well ... OK.
 
-50
-00:04:10,640 --> 00:04:14,260
-TREVOR: We can find out statistics on school places from them as well.
+45
+00:04:10,639 --> 00:04:14,259
+(Q30) [Q30答案句] TREVOR: We can find out statistics on school places from them as well.
 
-51
-00:04:14,260 --> 00:04:15,820
+46
+00:04:14,259 --> 00:04:15,819
 JULIE: Might as well.
 
-52
-00:04:15,820 --> 00:04:24,000
+47
+00:04:15,819 --> 00:04:18,319
 TREVOR: Look, Julie, it's almost time for our tutorials ... we can meet again on Monday ... but we need to prepare some stuff before then ...
+
