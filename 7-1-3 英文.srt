@@ -1,195 +1,192 @@
 1
-00:00:00,000 --> 00:00:44,700
-PART 3
+00:00:44,700 --> 00:00:52,250
+(Q21（笔记填空）) TUTOR: Well, you've both been looking at different styles of managing individuals in companies and the workplace.
 
 2
-00:00:44,700 --> 00:00:52,250
-TUTOR: Well, you've both been looking at different styles of managing individuals in companies and the workplace.
-
-3
-00:00:52,250 --> 00:00:54,300
+00:00:52,250 --> 00:00:54,299
 How's the research going, Philip?
 
-4
-00:00:54,300 --> 00:01:03,750
+3
+00:00:54,299 --> 00:01:03,750
 PHILIP: Well, I've been looking at why individualism, I mean individual differences, are such an important area of management studies.
 
-5
+4
 00:01:03,750 --> 00:01:13,700
 When you think about any organization, be it a family business or a multinational company, they are all fundamentally a group of people working together.
 
-6
+5
 00:01:13,700 --> 00:01:19,420
 But it's what these individuals contribute to their places of work that makes you realize how important they are.
 
-7
-00:01:19,420 --> 00:01:25,520
+6
+00:01:19,420 --> 00:01:25,519
 Of course they bring different ideas, but it's also their attitudes and their experiences of learning.
 
-8
-00:01:25,520 --> 00:01:28,670
+7
+00:01:25,519 --> 00:01:28,670
 Diversity is important in these areas too.
 
-9
-00:01:28,670 --> 00:01:33,600
+8
+00:01:28,670 --> 00:01:33,599
 TUTOR: So why do people behave so differently from one another at work?
 
-10
-00:01:33,600 --> 00:01:39,770
+9
+00:01:33,599 --> 00:01:39,769
 PHILIP: There are lots of reasons but research has shown a lot of it comes down to personality.
 
-11
-00:01:39,770 --> 00:01:41,900
+10
+00:01:39,769 --> 00:01:41,900
 And the other factor is gender.
 
-12
+11
 00:01:41,900 --> 00:01:49,150
 It's a well-known fact that men and women do lots of things in different ways, and the workplace is no different.
 
-13
-00:01:49,150 --> 00:01:52,360
+12
+00:01:49,150 --> 00:01:52,359
 TUTOR: Did you look at the effects of this variation on companies?
 
-14
-00:01:52,360 --> 00:02:01,920
+13
+00:01:52,359 --> 00:02:01,920
 PHILIP: Yes, I did. On the positive side, exposure to such diversity helps encourage creativity which is generally an asset to a company.
 
-15
+14
 00:02:01,920 --> 00:03:15,060
 But unfortunately individual differences are also the root of conflict between staff and they can lead to difficulties for management, which can sometimes be serious.
 
-16
-00:03:15,060 --> 00:03:25,220
+15
+00:03:15,060 --> 00:03:25,219
 TUTOR: Thanks, Philip. So now I guess the two main things to remember here are to identify individual talent and then to utilize it.
 
-17
-00:03:25,220 --> 00:03:30,100
-So Janice, you were looking at identifying different talents in workers.
+16
+00:03:25,219 --> 00:03:30,099
+(Q24) So Janice, you were looking at identifying different talents in workers.
 
-18
-00:03:30,100 --> 00:03:33,350
+17
+00:03:30,099 --> 00:03:33,349
 Do you think this is easy for managers to do?
 
-19
-00:03:33,350 --> 00:03:42,820
+18
+00:03:33,349 --> 00:03:42,819
 JANICE: Well, currently teamwork is in fashion in the workplace and in my opinion the importance of the individual is generally neglected.
 
+19
+00:03:42,819 --> 00:03:52,449
+[Q24答案句：A] What managers should be targeting is those employees who can take the lead in a situation and are not afraid to accept the idea of responsibility.
+
 20
-00:03:42,820 --> 00:03:52,450
-What managers should be targeting is those employees who can take the lead in a situation and are not afraid to accept the idea of responsibility.
+00:03:52,449 --> 00:04:02,550
+(Q25) TUTOR: That's true Janice but unfortunately many managers think the entire notion of encouraging individuality amongst their staff is far too hard.
 
 21
-00:03:52,450 --> 00:04:02,550
-TUTOR: That's true Janice but unfortunately many managers think the entire notion of encouraging individuality amongst their staff is far too hard.
+00:04:02,550 --> 00:04:15,620
+[Q25答案句] JANICE: Yes, that may be true but I think one of the most important tasks of managers is to consider the needs of the individual on one hand and group co-operation and conformity on the other.
 
 22
-00:04:02,550 --> 00:04:15,620
-JANICE: Yes, that may be true but I think one of the most important tasks of managers is to consider the needs of the individual on one hand and group co-operation and conformity on the other.
-
-23
-00:04:15,620 --> 00:04:20,299
+00:04:15,620 --> 00:04:20,298
 It requires creative thinking on the part of management to avoid tension.
 
-24
-00:04:20,299 --> 00:04:25,720
-TUTOR: So Janice, what kind of people do you think companies should be looking for?
+23
+00:04:20,298 --> 00:04:25,720
+(Q26) TUTOR: So Janice, what kind of people do you think companies should be looking for?
 
-25
+24
 00:04:25,720 --> 00:04:31,250
 JANICE: Well, it has to start from the very beginning when companies are looking for new employees.
 
-26
-00:04:31,250 --> 00:04:40,650
-When the personnel department is choosing between applicants they need to look for someone who's broken the mould and can think for themselves.
+25
+00:04:31,250 --> 00:04:40,649
+[Q26答案句A] When the personnel department is choosing between applicants they need to look for someone who's broken the mould and can think for themselves.
 
-27
-00:04:40,650 --> 00:04:51,770
+26
+00:04:40,649 --> 00:04:51,769
 Instead, people making these decisions often use a range of psychological tests to see if a person is a problem solver, or will do as they're told.
 
-28
-00:04:51,770 --> 00:04:55,960
+27
+00:04:51,769 --> 00:04:55,959
 I'm not convinced these qualities are actually the most important.
 
-29
-00:04:55,960 --> 00:04:59,850
-TUTOR: So do you think being a good team player is overrated?
+28
+00:04:55,959 --> 00:04:59,850
+(Q27) TUTOR: So do you think being a good team player is overrated?
 
-30
+29
 00:04:59,850 --> 00:05:03,000
 JANICE: NO, it's not overrated.
 
-31
+30
 00:05:03,000 --> 00:05:06,160
 You do need to learn the rules and learn them fast.
 
-32
+31
 00:05:06,160 --> 00:05:10,300
 No individual can get around this if you're working in an organization.
 
-33
+32
 00:05:10,300 --> 00:05:13,100
 TUTOR: So how should managers deal with this?
 
-34
+33
 00:05:13,100 --> 00:05:22,750
-JANICE: Rewards. When an individual demonstrates the behaviour the organisation expects, some kind of incentive can be given.
+[Q27干扰项C incentive 原词] JANICE: Rewards. When an individual demonstrates the behaviour the organisation expects, some kind of incentive can be given.
+
+34
+00:05:22,750 --> 00:05:30,149
+[Q27答案句B] What's important here is that this happens right at the beginning so new recruits learn the rules of the system immediately.
 
 35
-00:05:22,750 --> 00:05:30,150
-What's important here is that this happens right at the beginning so new recruits learn the rules of the system immediately.
+00:05:30,149 --> 00:05:37,000
+[Q27干扰项C： money = financial， not always ...] Also the incentive should be something the individual actually wants, and this isn't always just money.
 
 36
-00:05:30,150 --> 00:05:37,000
-Also the incentive should be something the individual actually wants, and this isn't always just money.
+00:05:37,000 --> 00:05:40,100
+(Q28（句子填空）) TUTOR: To come back to you, Philip.
 
 37
-00:05:37,000 --> 00:05:40,100
-TUTOR: To come back to you, Philip.
-
-38
 00:05:40,100 --> 00:05:44,550
 You were saying that recognition of good performers is essential.
 
-39
-00:05:44,550 --> 00:05:46,700
+38
+00:05:44,550 --> 00:05:46,699
 What else should managers be looking for?
 
-40
-00:05:46,700 --> 00:05:57,000
-PHILIP: Well, managing people means you not only have an understanding of your employees, but you also recognise the culture of the organization.
+39
+00:05:46,699 --> 00:05:57,000
+[Q28答案句] PHILIP: Well, managing people means you not only have an understanding of your employees, but you also recognise the culture of the organization.
 
-41
+40
 00:05:57,000 --> 00:06:04,350
 In fact, for some organizations creativity and individuality may be the last thing they want to see during working hours!
 
-42
+41
 00:06:04,350 --> 00:06:05,500
 TUTOR: Very true.
 
-43
+42
 00:06:05,500 --> 00:06:09,360
-PHILIP: Yes, but managing people isn't as easy as it looks.
+(Q29) PHILIP: Yes, but managing people isn't as easy as it looks.
+
+43
+00:06:09,360 --> 00:06:16,550
+[Q29答案句， increase 定位] For example, change in the workplace can be quite tricky, especially if there's a need to increase profit.
 
 44
-00:06:09,360 --> 00:06:16,550
-For example, change in the workplace can be quite tricky, especially if there's a need to increase profit.
+00:06:16,550 --> 00:06:24,509
+(Q30) [关注逻辑连接词 and 过渡到吓一条] And at times like these managers may have to give priority to profit rather than individual staff needs.
 
 45
-00:06:16,550 --> 00:06:24,510
-And at times like these managers may have to give priority to profit rather than individual staff needs.
-
-46
-00:06:24,510 --> 00:06:27,930
+00:06:24,509 --> 00:06:27,930
 TUTOR: Yes, and that creates difficult situations for people.
 
-47
+46
 00:06:27,930 --> 00:06:35,000
-PHILIP: Yes but what's important is that managers are able to deal with quite high levels of personal stress.
+[Q30答案句] PHILIP: Yes but what's important is that managers are able to deal with quite high levels of personal stress.
 
-48
-00:06:35,000 --> 00:06:42,770
+47
+00:06:35,000 --> 00:06:42,769
 During times of change they should be thinking not only about the strain on their staff but take time out to think of themselves.
 
-49
-00:06:42,770 --> 00:06:47,100
+48
+00:06:42,769 --> 00:06:45,269
 TUTOR: Absolutely. So what are the implications of that for ...
+
