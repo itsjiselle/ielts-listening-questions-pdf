@@ -7,35 +7,35 @@
 It's nice to see so many people in the audience.
 
 3
-00:00:06,931 --> 00:00:15,311
+00:00:06,931 --> 00:00:15,310
 For those of you who don't know very much about PS Camping, let me start by giving you some background information about the company.
 
 4
-00:00:15,311 --> 00:00:19,113
+00:00:15,310 --> 00:00:19,112
 The company started twenty-five years ago.
 
 5
-00:00:19,113 --> 00:00:30,861
+00:00:19,112 --> 00:00:30,861
 [Q11答案句] It actually opened as a retail chain selling camping equipment, and then twenty years ago, it bought a small number of campsites in the UK, and began offering camping holidays.
 
 6
-00:00:30,861 --> 00:00:38,370
+00:00:30,861 --> 00:00:38,369
 The company grew rapidly and has been providing holidays in continental Europe for the last fifteen years.
 
 7
-00:00:38,370 --> 00:00:44,755
+00:00:38,369 --> 00:00:44,755
 (Q12) If you book a camping holiday with us, you'll have a choice of over three hundred sites.
 
 8
-00:00:44,755 --> 00:00:52,504
+00:00:44,755 --> 00:00:52,503
 In Italy we now have some 64 sites that we either own, or have exclusive use of.
 
 9
-00:00:52,504 --> 00:01:00,422
+00:00:52,503 --> 00:01:00,421
 [Q12答案句] France is where we have the majority of sites, and we currently have a project to expand into Switzerland.
 
 10
-00:01:00,422 --> 00:01:08,391
+00:01:00,421 --> 00:01:08,391
 We also have a number of sites in Northern Spain, particularly in the mountainous region of Picos de Europa.
 
 11
@@ -43,20 +43,20 @@ We also have a number of sites in Northern Spain, particularly in the mountainou
 We've upgraded all these Spanish sites, and improved them considerably from their original three-star rating.
 
 12
-00:01:15,917 --> 00:01:20,889
+00:01:15,917 --> 00:01:20,888
 (Q13) We believe our holidays offer superb facilities for the whole family.
 
 13
-00:01:20,889 --> 00:01:30,245
+00:01:20,888 --> 00:01:30,245
 Parents who want their children to be fully occupied for all or part of the day can take advantage of our children's activities.
 
 14
-00:01:30,245 --> 00:01:35,067
+00:01:30,245 --> 00:01:35,066
 These are organised by our well-qualified and enthusiastic staff.
 
 15
-00:01:35,067 --> 00:01:43,804
-Each day kicks off with a sports match, perhaps football, or volleyball, followed by an hour of drama for everyone.
+00:01:35,066 --> 00:01:43,804
+[Q13答案句] Each day kicks off with a sports match, perhaps football, or volleyball, followed by an hour of drama for everyone.
 
 16
 00:01:43,804 --> 00:01:49,391
@@ -64,14 +64,14 @@ This may include singing or dancing, mime or other activities.
 
 17
 00:01:49,391 --> 00:01:58,558
-[Q13答案句] In the afternoon, there's a different art activity for each day of the week including a poster competition or model making.
+In the afternoon, there's a different art activity for each day of the week including a poster competition or model making.
 
 18
-00:01:58,558 --> 00:02:08,505
+00:01:58,558 --> 00:02:08,504
 (Q14) What's more, our sites are truly child-friendly, and, with this in mind, we operate a no-noise rule in the evenings.
 
 19
-00:02:08,505 --> 00:02:21,745
+00:02:08,504 --> 00:02:21,745
 [Q14答案句] Children's evening activities usually finish at 9.30, or occasionally 10, and from 10.30 holiday-makers are expected to be quiet in the areas where there are tents.
 
 20
@@ -87,39 +87,39 @@ If you haven't organised an annual insurance policy of your own,&nbsp; you'll ne
 [Q15答案句] and we require that you arrange this when you make your holiday reservation.
 
 23
-00:02:43,038 --> 00:02:49,087
+00:02:43,038 --> 00:02:49,086
 (Q16) There are many advantages to choosing PS Camping, and to recommending it to others.
 
 24
-00:02:49,087 --> 00:03:01,113
+00:02:49,086 --> 00:03:01,112
 As a regular customer, you'll be kept informed of special offers, and your friends can benefit from ten per cent off their holiday, or book a luxury tent for the price of a standard one.
 
 25
-00:03:01,113 --> 00:03:09,372
+00:03:01,112 --> 00:03:09,372
 [Q16答案句] In return, we'll send you a thank-you present, which you can choose from a list of high-quality items.
 
 26
-00:03:09,372 --> 00:03:14,015
+00:03:09,372 --> 00:03:14,014
 (Q17（配对）) When it comes to our tents, these are equipped to the highest standard.
 
 27
-00:03:14,015 --> 00:03:24,185
+00:03:14,014 --> 00:03:24,185
 We really do think of every essential detail, from an oven and cooking rings fuelled by bottled gas, to mirrors in the bedroom areas.
 
 28
-00:03:24,185 --> 00:03:35,863
+00:03:24,185 --> 00:03:35,862
 If you don't want to cook indoors, you can borrow a barbecue if you ask in advance for one to be made available, and there's even a picnic blanket to sit on outside your tent.
 
 29
-00:03:35,863 --> 00:03:43,352
+00:03:35,862 --> 00:03:43,352
 (Q18) Inside, a box of games and toys can be found, and children's tents can be hired if required.
 
 30
-00:03:43,352 --> 00:03:55,957
+00:03:43,352 --> 00:03:55,956
 (Q19) All tents have a fridge, and if you want to spend the day on the beach, for example, ask for a specially designed PS Camping cool box, which will keep your food and drinks chilled.
 
 31
-00:03:55,957 --> 00:04:08,263
+00:03:55,956 --> 00:04:08,263
 (Q20) There are excellent washing facilities at all our sites, with washing machines and clothes lines in the central areas, along with mops and buckets in case your tent needs cleaning during your stay.
 
 32
