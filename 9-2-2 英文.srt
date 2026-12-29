@@ -1,9 +1,9 @@
 1
-00:00:00,489 --> 00:00:09,247
+00:00:00,489 --> 00:00:09,246
 (Q11（table横纵表格填空）) Hello, I'm delighted to welcome you to our Wildlife Club, and very pleased that you're interested in the countryside and the plants and creatures of this area.
 
 2
-00:00:09,247 --> 00:00:15,576
+00:00:09,246 --> 00:00:15,576
 I think you'll be surprised at the variety we have here, even though we're not far from London.
 
 3
@@ -23,11 +23,11 @@ This has been public land for hundreds of years, and what you'll find interestin
 There's an information board about the plants and animals you can see here, and by the way, the common is accessible 24 hours a day.
 
 7
-00:00:46,575 --> 00:00:51,933
+00:00:46,575 --> 00:00:51,932
 (Q12) Then there's Holt Island, which is noted for its great range of trees.
 
 8
-00:00:51,933 --> 00:01:01,512
+00:00:51,932 --> 00:01:01,512
 In the past willows were grown here commercially for basket-making, and this ancient craft has recently been reintroduced.
 
 9
@@ -60,39 +60,39 @@ On Monday you can learn about herbs, and how they've been used over the centurie
 
 16
 00:01:51,102 --> 00:01:58,257
-You'll start with a tour of our herb garden, practise the technique of using them as colour dyes for cloth.
+[Q14答案句] You'll start with a tour of our herb garden, practise the technique of using them as colour dyes for cloth.
 
 17
 00:01:58,257 --> 00:02:04,680
-And listen to an illustrated talk about their use in cooking and medicine.
+[Q14干扰项A： cooking= food， 但只是听一个讲座，关于 herb的使用] And listen to an illustrated talk about their use in cooking and medicine.
 
 18
-00:02:04,680 --> 00:02:12,486
+00:02:04,680 --> 00:02:12,485
 (Q15) Then on Wednesday you can join local experts to discover the variety of insects and birds that appear in the evening.
 
 19
-00:02:12,486 --> 00:02:20,974
-We keep to a small number of people in the group, so if you want to go you'll need to phone the park ranger a few days ahead.
+00:02:12,485 --> 00:02:20,973
+[Q15干扰项A+ Q15答案句B] We keep to a small number of people in the group, so if you want to go you'll need to phone the park ranger a few days ahead.
 
 20
-00:02:20,974 --> 00:02:25,528
-There's a small charge, which you should pay when you turn up.
+00:02:20,973 --> 00:02:25,527
+[Q15干扰项C] There's a small charge, which you should pay when you turn up.
 
 21
-00:02:25,528 --> 00:02:34,174
+00:02:25,527 --> 00:02:34,174
 (Q16) I'm sure you're all keen to help with the practical task of looking after the park, so on Saturday you can join a working party.
 
 22
 00:02:34,174 --> 00:02:44,139
-You'll have a choice of all sorts of activities, from planting hedges to picking up litter so you'll be able to change from one to another when you feel like it.
+[Q16干扰项C， before the event未提及] You'll have a choice of all sorts of activities, from planting hedges to picking up litter so you'll be able to change from one to another when you feel like it.
 
 23
-00:02:44,139 --> 00:02:51,677
-The rangers will be hard at work all day, but do come and join in, even for just a short while.
+00:02:44,139 --> 00:02:51,676
+[Q16干扰项B： 不需要呆一整天] The rangers will be hard at work all day, but do come and join in, even for just a short while.
 
 24
-00:02:51,677 --> 00:02:58,657
-One thing, though, is to make sure you're wearing something that you don't mind getting dirty or torn.
+00:02:51,676 --> 00:02:58,657
+[Q16答案句A] One thing, though, is to make sure you're wearing something that you don't mind getting dirty or torn.
 
 25
 00:02:58,657 --> 00:03:08,116
@@ -103,11 +103,11 @@ One thing, though, is to make sure you're wearing something that you don't mind 
 This slide doesn't really indicate how big it is, but anyway, you can see the two gates into the park, and the main paths.
 
 27
-00:03:17,020 --> 00:03:24,588
+00:03:17,020 --> 00:03:24,587
 [Q17答案句] As you can see, there's a lake in the north west of the park, with a bird hide to the west of it, at the end of a path.
 
 28
-00:03:24,588 --> 00:03:29,883
+00:03:24,587 --> 00:03:29,883
 So it'll be a nice quiet place for watching the birds on the lake.
 
 29
@@ -119,10 +119,10 @@ So it'll be a nice quiet place for watching the birds on the lake.
 (Q19) [Q19答案句] And if you just want to sit and relax, you can go to the flower garden; that's the circular area on the map surrounded by paths.
 
 31
-00:03:47,318 --> 00:03:53,843
+00:03:47,318 --> 00:03:53,842
 (Q20) [Q20答案句] And finally, there's a wooded area in the western section of the park, between two paths.
 
 32
-00:03:53,843 --> 00:03:56,343
+00:03:53,842 --> 00:03:56,342
 Okay, that's enough from me, so let's go on to…
 
