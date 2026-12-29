@@ -1,9 +1,9 @@
 1
-00:00:00,489 --> 00:00:09,247
+00:00:00,489 --> 00:00:09,246
 (Q11（table横纵表格填空）) ⭐ be delighted to do sth —— 很高兴做某事｜be interested in... —— 对……感兴趣｜plants and creatures —— 植物和生物
 
 2
-00:00:09,247 --> 00:00:15,576
+00:00:09,246 --> 00:00:15,576
 ⭐ be surprised at... —— 对……感到惊讶｜a variety of... —— 各种各样的……
 
 3
@@ -23,11 +23,11 @@
 ⭐ information board —— 信息牌｜by the way —— 顺便说一下｜be accessible —— 可进入的；开放使用的
 
 7
-00:00:46,575 --> 00:00:51,933
+00:00:46,575 --> 00:00:51,932
 (Q12) ⭐ be noted for... —— 因……而闻名｜a great range of... —— 大量不同种类的……
 
 8
-00:00:51,933 --> 00:01:01,512
+00:00:51,932 --> 00:01:01,512
 ⭐ commercially —— 商业性地｜basket-making —— 编篮｜ancient craft —— 古老工艺｜be reintroduced —— 被重新引入
 
 9
@@ -60,39 +60,39 @@
 
 16
 00:01:51,102 --> 00:01:58,257
-⭐ start with... —— 从……开始｜tour of... —— ……参观｜technique of doing sth —— 做某事的技术｜colour dyes —— 染料
+[Q14答案句] ⭐ start with... —— 从……开始｜tour of... —— ……参观｜technique of doing sth —— 做某事的技术｜colour dyes —— 染料
 
 17
 00:01:58,257 --> 00:02:04,680
-⭐ illustrated talk —— 图文讲座｜use in... —— 在……中的用途
+[Q14干扰项A： cooking= food， 但只是听一个讲座，关于 herb的使用] ⭐ illustrated talk —— 图文讲座｜use in... —— 在……中的用途
 
 18
-00:02:04,680 --> 00:02:12,486
+00:02:04,680 --> 00:02:12,485
 (Q15) ⭐ join experts —— 加入专家团队｜a variety of... —— 各种各样的……｜appear in the evening —— 晚上出现
 
 19
-00:02:12,486 --> 00:02:20,974
-⭐ keep to a number —— 限制在某个数量｜a small number of... —— 少量……｜a few days ahead —— 提前几天｜park ranger —— 公园管理员
+00:02:12,485 --> 00:02:20,973
+[Q15干扰项A+ Q15答案句B] ⭐ keep to a number —— 限制在某个数量｜a small number of... —— 少量……｜a few days ahead —— 提前几天｜park ranger —— 公园管理员
 
 20
-00:02:20,974 --> 00:02:25,528
-⭐ a small charge —— 小额费用｜turn up —— 到达；出现
+00:02:20,973 --> 00:02:25,527
+[Q15干扰项C] ⭐ a small charge —— 小额费用｜turn up —— 到达；出现
 
 21
-00:02:25,528 --> 00:02:34,174
+00:02:25,527 --> 00:02:34,174
 (Q16) ⭐ be keen to do sth —— 热衷于做某事｜look after —— 照顾｜working party —— 工作小组
 
 22
 00:02:34,174 --> 00:02:44,139
-⭐ a choice of... —— ……的选择｜all sorts of... —— 各种各样的……｜plant hedges —— 种植树篱｜pick up litter —— 捡垃圾｜feel like doing sth —— 想做某事
+[Q16干扰项C， before the event未提及] ⭐ a choice of... —— ……的选择｜all sorts of... —— 各种各样的……｜plant hedges —— 种植树篱｜pick up litter —— 捡垃圾｜feel like doing sth —— 想做某事
 
 23
-00:02:44,139 --> 00:02:51,677
-⭐ ranger 护林员; 公园管理员 ｜be hard at work —— 努力工作｜join in —— 参与
+00:02:44,139 --> 00:02:51,676
+[Q16干扰项B： 不需要呆一整天] ⭐ ranger 护林员; 公园管理员 ｜be hard at work —— 努力工作｜join in —— 参与
 
 24
-00:02:51,677 --> 00:02:58,657
-⭐ make sure —— 确保｜don't mind doing sth —— 不介意做某事｜get dirty/torn —— 变脏/破损
+00:02:51,676 --> 00:02:58,657
+[Q16答案句A] ⭐ make sure —— 确保｜don't mind doing sth —— 不介意做某事｜get dirty/torn —— 变脏/破损
 
 25
 00:02:58,657 --> 00:03:08,116
@@ -103,11 +103,11 @@
 ⭐ indicate —— 表明；显示｜main paths —— 主要道路
 
 27
-00:03:17,020 --> 00:03:24,588
+00:03:17,020 --> 00:03:24,587
 [Q17答案句] ⭐ north west —— 西北｜bird hide —— 观鸟屋｜at the end of... —— 在……尽头
 
 28
-00:03:24,588 --> 00:03:29,883
+00:03:24,587 --> 00:03:29,883
 ⭐ a quiet place for doing sth —— 做某事的安静场所
 
 29
@@ -119,10 +119,10 @@
 (Q19) [Q19答案句] ⭐ sit and relax —— 坐下休息｜circular area —— 圆形区域｜be surrounded by... —— 被……包围
 
 31
-00:03:47,318 --> 00:03:53,843
+00:03:47,318 --> 00:03:53,842
 (Q20) [Q20答案句] ⭐ wooded area —— 林区｜western section —— 西部区域｜between two paths —— 两条路之间
 
 32
-00:03:53,843 --> 00:03:56,343
+00:03:53,842 --> 00:03:56,342
 ⭐ that's enough from me —— 我就讲到这里
 
