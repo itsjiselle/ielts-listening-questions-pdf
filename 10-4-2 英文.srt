@@ -1,18 +1,18 @@
 1
-00:00:00,225 --> 00:00:05,334
+00:00:00,225 --> 00:00:05,333
 (Q11（单选）) Welcome to Manham Port, where a thousand years of history are brought to life.
 
 2
-00:00:05,334 --> 00:00:27,506
+00:00:05,333 --> 00:00:27,506
 All the family can enjoy a day out at Manham: visit our copper mine, see models of the machinery it used, have your photo taken in nineteenth-century costume, experience at first hand how people lived at different stages throughout history, and especially how children studied, worked and played.
 
 3
-00:00:27,506 --> 00:00:43,030
-[Q11干扰项C： 只是描述位置， 并不是C中说的good 位置， 偷换概念] The port of Manham is located in beautiful and peaceful countryside, on a bend in the great River Avon, and developed here because it's the highest navigable point of the Avon - boats can go no higher up this river&nbsp;
+00:00:27,506 --> 00:00:35,403
+[Q11干扰项C： 只是描述位置， 并不是C中说的good 位置， 偷换概念] The port of Manham is located in beautiful and peaceful countryside, on a bend in the great River Avon,&nbsp;
 
 4
-00:00:43,030 --> 00:00:51,158
-[Q11答案句（B） handy = convenient， load and unload = transport 解释型] and proved a handy place to load and unload cargo to and from the sea, which is over 23 miles away.&nbsp;
+00:00:35,403 --> 00:00:51,158
+[Q11答案句（B） handy = convenient， load and unload = transport 解释型] and developed here because it's the highest navigable point of the Avon - boats can go no higher up this river. And proved a handy place to load and unload cargo to and from the sea, which is over 23 miles away.&nbsp;
 
 5
 00:00:51,158 --> 00:01:10,411
@@ -63,58 +63,58 @@ The intention, and we believe this will be realised before the end of the year, 
 (Q16（Table填空）) [铜矿参观体验] But what can you do and see on your visit today?
 
 17
-00:02:48,550 --> 00:02:54,552
+00:02:48,550 --> 00:02:54,551
 Here are just a few highlights. We suggest you start with the visit to the copper mine.
 
 18
-00:02:54,552 --> 00:03:03,580
+00:02:54,551 --> 00:03:03,580
 Travel on converted mining trains and journey into the depths of the mountain along seams once worked by hundreds of miners.
 
 19
-00:03:03,580 --> 00:03:08,885
+00:03:03,580 --> 00:03:08,884
 Watch out especially for the great pumping machines which rid the mine of water.
 
 20
-00:03:08,885 --> 00:03:21,545
+00:03:08,884 --> 00:03:21,544
 But please be warned that, like all mines, ours is very dark and closed in and we do say that children under five and also dogs should NOT be taken into the mine.
 
 21
-00:03:21,545 --> 00:03:25,747
+00:03:21,544 --> 00:03:25,747
 [村庄学校与游戏展览] The next recommended visit is to the village school.
 
 22
-00:03:25,747 --> 00:03:32,706
+00:03:25,747 --> 00:03:32,705
 While looking round the classrooms, take a special look at our display of games, which is one of the largest in the world.
 
 23
-00:03:32,706 --> 00:03:37,838
+00:03:32,705 --> 00:03:37,837
 And it's recommended that you time your visit to coincide with a guided tour.
 
 24
-00:03:37,838 --> 00:03:42,060
+00:03:37,837 --> 00:03:42,060
 This will give you the opportunity to ask lots of questions.
 
 25
-00:03:42,060 --> 00:03:47,332
+00:03:42,060 --> 00:03:47,331
 [古老帆船与参观提醒] Near the school is the beautiful old sailing ketch called The George'.
 
 26
-00:03:47,332 --> 00:03:50,961
+00:03:47,331 --> 00:03:50,961
 You are welcome to board the boat and look round the cabins.
 
 27
-00:03:50,961 --> 00:03:58,527
+00:03:50,961 --> 00:03:58,526
 Look out for the ship's wheel which was missing until only five years ago when it was dredged out of the silt by a local fisherman.
 
 28
-00:03:58,527 --> 00:04:05,527
+00:03:58,526 --> 00:04:05,526
 We have no idea how it got there but it's been polished and proudly restored to its original place on the boat.
 
 29
-00:04:05,527 --> 00:04:13,076
+00:04:05,526 --> 00:04:13,075
 Please take care going down the ladders if you wish to visit the lower deck - we don't recommend you allow young children to use them.
 
 30
-00:04:13,076 --> 00:04:15,576
+00:04:13,075 --> 00:04:15,575
 So we hope you have a memorable visit to Manham Port and will tell your friends all about us.
 
